@@ -1,0 +1,8 @@
+# Application materials and communications
+
+1. Extract institution-specific prompts, length, format, permitted assistance, submission route and evaluation criteria. Map each to verified applicant evidence or an explicit gap.
+2. Build a claim inventory from the actual CV, transcript or user-provided facts. Preserve dates, contributions, achievement scope and authorship across documents. Mark future plans as plans. If source details are missing, leave a clearly marked question for review.
+3. For an SOP or research statement, connect a relevant experience to a specific question, the applicant's evidence, and the program's verified resources. For a proposal, separate preliminary facts, intended methods and expected contributions. For prerequisites, map actual coursework to published objectives and credit rules. For a waiver, state the applicable rule and available documentation.
+4. For targeted outreach, verify the recipient, policy and exact paper or project before writing. State the purpose, a specific connection, one or two relevant applicant facts and a concrete question. Recruitment may remain unknown. Drafts remain local until the applicant authorizes a send.
+5. For reference requests, provide a date, program, submission mechanism and verified materials. A referee-requested draft is clearly marked for that referee's independent review. Preserve confidentiality and independent authorship. Do not fabricate accomplishments, endorsements, signatures or contacts.
+6. Perform a final check for institution names, private identifiers, factual consistency, unresolved placeholders and the program's submission rules. Provide editable text and distinguish revision notes from the draft.
