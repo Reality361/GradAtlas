@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "harbor-mscs-2027",
+  "university": "Fictional Harbor University",
+  "country": "Canada",
+  "campus": "Harbor",
+  "department": "Computing",
+  "name": "Computer Science",
+  "degree": "MSc",
+  "track": "Thesis",
+  "intake": "2027 Fall",
+  "applicant_category": "international",
+  "claims": {
+    "application_cutoff": {
+      "value": null,
+      "evidence_ids": [
+        "program-cutoff",
+        "portal-cutoff"
+      ]
+    },
+    "priority_funding_cutoff": {
+      "value": null,
+      "evidence_ids": [
+        "funding-round"
+      ]
+    },
+    "old_tuition": {
+      "value": null,
+      "evidence_ids": [
+        "prior-fees"
+      ]
+    },
+    "application_fee": {
+      "value": 0,
+      "evidence_ids": [
+        "fee-schedule"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "id": "program-cutoff",
+      "scope": {
+        "program_id": "harbor-mscs-2027",
+        "intake": "2027 Fall",
+        "applicant_category": "international"
+      },
+      "url": "https://harbor.example/program-cutoff",
+      "title": "Fictional Harbor University program-cutoff",
+      "authority": "Fictional official source",
+      "support": "October 10 at 17:00 local time",
+      "retrieved": "2026-12-29",
+      "effective": null,
+      "state": "conflicting_official",
+      "ambiguity": null,
+      "recheck_on": null
+    },
+    {
+      "id": "portal-cutoff",
+      "scope": {
+        "program_id": "harbor-mscs-2027",
+        "intake": "2027 Fall",
+        "applicant_category": "international"
+      },
+      "url": "https://harbor.example/portal-cutoff",
+      "title": "Fictional Harbor University portal-cutoff",
+      "authority": "Fictional official source",
+      "support": "October 11 at 17:00 local time",
+      "retrieved": "2026-12-29",
+      "effective": null,
+      "state": "conflicting_official",
+      "ambiguity": null,
+      "recheck_on": null
+    },
+    {
+      "id": "funding-round",
+      "scope": {
+        "program_id": "harbor-mscs-2027",
+        "intake": "2027 Fall",
+        "applicant_category": "international"
+      },
+      "url": "https://harbor.example/funding-round",
+      "title": "Fictional Harbor University funding-round",
+      "authority": "Fictional official source",
+      "support": "Priority deadline will be announced when the round opens.",
+      "retrieved": "2026-12-29",
+      "effective": null,
+      "state": "not_yet_announced",
+      "ambiguity": null,
+      "recheck_on": null
+    },
+    {
+      "id": "prior-fees",
+      "scope": {
+        "program_id": "harbor-mscs-2027",
+        "intake": "2027 Fall",
+        "applicant_category": "international"
+      },
+      "url": "https://harbor.example/prior-fees",
+      "title": "Fictional Harbor University prior-fees",
+      "authority": "Fictional official source",
+      "support": "Previous intake fees only.",
+      "retrieved": "2026-12-29",
+      "effective": null,
+      "state": "historical",
+      "ambiguity": null,
+      "recheck_on": null
+    },
+    {
+      "id": "fee-schedule",
+      "scope": {
+        "program_id": "harbor-mscs-2027",
+        "intake": "2027 Fall",
+        "applicant_category": "international"
+      },
+      "url": "https://harbor.example/fee-schedule",
+      "title": "Fictional Harbor University fee-schedule",
+      "authority": "Fictional official source",
+      "support": "Application fee is waived for this intake.",
+      "retrieved": "2026-12-29",
+      "effective": null,
+      "state": "officially_verified",
+      "ambiguity": null,
+      "recheck_on": "2027-06-01"
+    }
+  ],
+  "questions": [
+    "Which application cutoff applies to this intake?"
+  ]
+}

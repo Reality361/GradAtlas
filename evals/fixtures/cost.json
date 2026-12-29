@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "currency": "CAD",
+  "horizon": "Two academic years",
+  "assumptions": [
+    "Synthetic figures and illustrative exchange rate."
+  ],
+  "rates": {
+    "USD": {
+      "multiplier": 1.35,
+      "date": "2026-12-29",
+      "source": "Synthetic FX observation"
+    }
+  },
+  "items": [
+    {
+      "id": "tuition",
+      "label": "International tuition",
+      "kind": "expense",
+      "currency": "CAD",
+      "amount": 15000,
+      "units": 2,
+      "basis": "annual",
+      "source": "Synthetic fee schedule"
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "kind": "expense",
+      "currency": "USD",
+      "amount": 1000,
+      "units": 1,
+      "basis": "one_time",
+      "source": "Synthetic travel quote"
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "kind": "expense",
+      "currency": "CAD",
+      "amount": null,
+      "units": 24,
+      "basis": "monthly",
+      "source": null
+    },
+    {
+      "id": "award",
+      "label": "Guaranteed award",
+      "kind": "confirmed_funding",
+      "currency": "CAD",
+      "amount": 10000,
+      "units": 1,
+      "basis": "program",
+      "source": "Synthetic signed award letter"
+    },
+    {
+      "id": "contest",
+      "label": "Competitive scholarship",
+      "kind": "competitive_funding",
+      "currency": "CAD",
+      "amount": 5000,
+      "units": 1,
+      "basis": "program",
+      "source": "Synthetic award catalogue"
+    }
+  ]
+}

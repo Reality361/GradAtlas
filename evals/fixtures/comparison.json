@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "criteria": [
+    {
+      "id": "fit",
+      "label": "Research fit",
+      "weight": 3,
+      "anchor": "0 no fit, 100 strong verified fit"
+    },
+    {
+      "id": "cost",
+      "label": "Affordability",
+      "weight": 2,
+      "anchor": "0 above budget, 100 well below budget"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "intake",
+      "label": "Required intake"
+    },
+    {
+      "id": "budget",
+      "label": "Within budget"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "harbor",
+      "checks": {
+        "intake": true,
+        "budget": true
+      },
+      "scores": {
+        "fit": 95,
+        "cost": 60
+      }
+    },
+    {
+      "id": "bay",
+      "checks": {
+        "intake": true,
+        "budget": true
+      },
+      "scores": {
+        "fit": 70,
+        "cost": 90
+      }
+    },
+    {
+      "id": "pending",
+      "checks": {
+        "intake": true,
+        "budget": null
+      },
+      "scores": {
+        "fit": 100,
+        "cost": 100
+      }
+    },
+    {
+      "id": "excluded",
+      "checks": {
+        "intake": false,
+        "budget": null
+      },
+      "scores": {}
+    },
+    {
+      "id": "partial",
+      "checks": {
+        "intake": true,
+        "budget": true
+      },
+      "scores": {
+        "fit": 100,
+        "cost": null
+      }
+    }
+  ],
+  "scenarios": {
+    "cost_priority": {
+      "fit": 1,
+      "cost": 4
+    }
+  }
+}

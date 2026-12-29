@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "applicant_id": "synthetic-01",
+  "applications": [
+    {
+      "id": "app-01",
+      "program_id": "harbor-mscs-2027",
+      "intake": "2027 Fall",
+      "status": "preparing",
+      "submission": null,
+      "components": {
+        "fee": "complete",
+        "form": "complete",
+        "reference": "missing"
+      },
+      "deadlines": [
+        {
+          "id": "reference",
+          "title": "Fictional reference",
+          "kind": "references",
+          "applicant_category": "international",
+          "round": null,
+          "timing": "fixed",
+          "date": "2027-10-05",
+          "time": null,
+          "utc_offset": null,
+          "zone_label": "America/Vancouver",
+          "source": null,
+          "depends_on": [],
+          "done": false
+        },
+        {
+          "id": "form",
+          "title": "Fictional form",
+          "kind": "application",
+          "applicant_category": "international",
+          "round": null,
+          "timing": "fixed",
+          "date": "2027-10-10",
+          "time": "17:00",
+          "utc_offset": "-07:00",
+          "zone_label": "America/Vancouver",
+          "source": {
+            "id": "official-form",
+            "scope": {
+              "program_id": "harbor-mscs-2027",
+              "intake": "2027 Fall",
+              "applicant_category": "international"
+            },
+            "url": "https://harbor.example/official-form",
+            "title": "Fictional Harbor University official-form",
+            "authority": "Fictional official source",
+            "support": "October 10, 17:00 PDT.",
+            "retrieved": "2026-12-29",
+            "effective": null,
+            "state": "officially_verified",
+            "ambiguity": null,
+            "recheck_on": null
+          },
+          "depends_on": [
+            "reference"
+          ],
+          "done": false
+        },
+        {
+          "id": "funding",
+          "title": "Fictional funding",
+          "kind": "funding",
+          "applicant_category": "international",
+          "round": null,
+          "timing": "unannounced",
+          "date": null,
+          "time": null,
+          "utc_offset": null,
+          "zone_label": null,
+          "source": {
+            "id": "funding-round",
+            "scope": {
+              "program_id": "harbor-mscs-2027",
+              "intake": "2027 Fall",
+              "applicant_category": "international"
+            },
+            "url": "https://harbor.example/funding-round",
+            "title": "Fictional Harbor University funding-round",
+            "authority": "Fictional official source",
+            "support": "Priority deadline will be announced when the round opens.",
+            "retrieved": "2026-12-29",
+            "effective": null,
+            "state": "not_yet_announced",
+            "ambiguity": null,
+            "recheck_on": null
+          },
+          "depends_on": [],
+          "done": false
+        }
+      ]
+    }
+  ]
+}

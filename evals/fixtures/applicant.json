@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "synthetic-01",
+  "confirmed_on": "2026-12-29",
+  "facts": {
+    "degree": "BSc Computing",
+    "gpa": {
+      "value": 8.1,
+      "scale": 10
+    },
+    "ielts": {
+      "overall": 7,
+      "writing": 5.5,
+      "reading": 8,
+      "listening": 7.5,
+      "speaking": 7
+    },
+    "medium_of_instruction_letter": true,
+    "prerequisite": "In progress"
+  },
+  "preferences": {
+    "study_mode": "Thesis",
+    "funding": "Required"
+  },
+  "assumptions": []
+}

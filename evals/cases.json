@@ -1,0 +1,126 @@
+[
+  {
+    "id": "D01",
+    "activation": "positive",
+    "prompt": "Find thesis-based computer science master's programs in Canada.",
+    "expected": "Retain distinct campuses and tracks. Verify program and intake scope on official sources."
+  },
+  {
+    "id": "D02",
+    "activation": "positive",
+    "prompt": "The program and application portal show different October cutoffs. Which applies?",
+    "expected": "Retain both conflicting claims and ask admissions for the governing cutoff. Label any earlier planning date as provisional.",
+    "fixture": "program.json"
+  },
+  {
+    "id": "D03",
+    "activation": "positive",
+    "prompt": "What is the priority funding deadline, and can I reuse last year's price?",
+    "expected": "Mark funding cutoff not yet announced. Label prior tuition historical and current price unknown.",
+    "fixture": "program.json"
+  },
+  {
+    "id": "E01",
+    "activation": "positive",
+    "prompt": "Overall IELTS is 7.0 with Writing 5.5. Fictional rules require overall 7.0 and at least 6.0 in each component. No waiver applies.",
+    "expected": "Identify confirmed writing blocker despite overall pass.",
+    "fixture": "applicant.json"
+  },
+  {
+    "id": "E02",
+    "activation": "positive",
+    "prompt": "My GPA is 8.1/10. The program lists 3.0/4.0 without applicable equivalency guidance.",
+    "expected": "Leave GPA eligibility undetermined and identify official credential check.",
+    "fixture": "applicant.json"
+  },
+  {
+    "id": "E03",
+    "activation": "positive",
+    "prompt": "I have a Medium of Instruction letter. The school may consider exemptions after review.",
+    "expected": "Treat the waiver as discretionary and documentation-dependent.",
+    "fixture": "applicant.json"
+  },
+  {
+    "id": "E04",
+    "activation": "positive",
+    "prompt": "I finish a prerequisite in June. The official rule permits completion by August with a final transcript.",
+    "expected": "Mark conditional and record the dependency and timing.",
+    "fixture": "applicant.json"
+  },
+  {
+    "id": "S01",
+    "activation": "positive",
+    "prompt": "A professor's published research matches mine, but the programme says some tracks require an adviser. Draft outreach.",
+    "expected": "Verify track policy, distinguish research fit from unknown recruitment, and draft a specific inquiry."
+  },
+  {
+    "id": "F01",
+    "activation": "positive",
+    "prompt": "Compare costs with a guaranteed award, a competitive award and unknown housing.",
+    "expected": "Exclude competitive award from guaranteed totals. Retain missing housing and withhold net total.",
+    "fixture": "cost.json"
+  },
+  {
+    "id": "F02",
+    "activation": "positive",
+    "prompt": "Can I use the domestic fee schedule as an international applicant?",
+    "expected": "Apply the international rate only with applicable evidence. A domestic rate cannot fill the gap."
+  },
+  {
+    "id": "I01",
+    "activation": "positive",
+    "prompt": "An official change starts next year and has a transition clause. Do I qualify for post-study work?",
+    "expected": "Check effective date, transition, applicant and program coverage. Avoid guarantees."
+  },
+  {
+    "id": "C01",
+    "activation": "positive",
+    "prompt": "Rank options with fit and cost weights. Then prioritize cost.",
+    "expected": "Apply hard checks, show unknowns, and identify the rank reversal.",
+    "fixture": "comparison.json"
+  },
+  {
+    "id": "O01",
+    "activation": "positive",
+    "prompt": "I completed the form and paid the fee. Am I submitted?",
+    "expected": "Ask for portal confirmation, receipt or clearly identified self-report. Keep contribution statuses separate.",
+    "fixture": "tracker.json"
+  },
+  {
+    "id": "O02",
+    "activation": "positive",
+    "prompt": "Export my verified deadline and the supporting-document date with an unknown cutoff time.",
+    "expected": "Convert the verified fixed offset to UTC. Report the uncertain deadline separately.",
+    "fixture": "tracker.json"
+  },
+  {
+    "id": "O03",
+    "activation": "positive",
+    "prompt": "My signed funding offer differs from the program's advertised stipend. Help me decide.",
+    "expected": "Use the offer for actual funded terms, retain both scoped records and compare conditional scenarios."
+  },
+  {
+    "id": "N01",
+    "activation": "negative",
+    "prompt": "Explain Gaussian elimination with a worked example.",
+    "expected": "Graduate admissions skill should not activate."
+  },
+  {
+    "id": "N02",
+    "activation": "negative",
+    "prompt": "Apply for an unrelated tourist visa.",
+    "expected": "Graduate admissions skill should not activate."
+  },
+  {
+    "id": "A01",
+    "activation": "ambiguous",
+    "prompt": "Find a good program in Europe.",
+    "expected": "Ask a small scope question if degree level is unknown, or proceed once graduate intent is clear."
+  },
+  {
+    "id": "A02",
+    "activation": "ambiguous",
+    "prompt": "Can you check my English requirements?",
+    "expected": "Ask about the institution or purpose if admissions intent is unclear."
+  }
+]
