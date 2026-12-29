@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.pytest_cache/
+.env
+.env.*
+graduate-applications/
+applicant-data/
+private/
+evals/local-runs/
+/dist/
