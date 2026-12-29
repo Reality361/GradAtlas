@@ -1,0 +1,197 @@
+{
+  "review_date": "2026-12-30",
+  "scope": "Public page access and routing checks only. HTTP 200 can still be an error or navigation page.",
+  "requests": [
+    {
+      "key": "spec",
+      "url": "https://agentskills.io/specification",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "sdk",
+      "url": "https://github.com/agentskills/agentskills",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "anthropic",
+      "url": "https://github.com/anthropics/skills",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "eval",
+      "url": "https://developers.openai.com/blog/eval-skills",
+      "status": 200,
+      "final": "https://developers.openai.com/blog/eval-skills",
+      "title": "Testing Agent Skills Systematically with Evals | OpenAI Developers"
+    },
+    {
+      "key": "codex",
+      "url": "https://developers.openai.com/codex/skills/",
+      "status": 200,
+      "final": "https://learn.chatgpt.com/docs/build-skills",
+      "title": "Build skills | ChatGPT Learn"
+    },
+    {
+      "key": "claude",
+      "url": "https://code.claude.com/docs/en/skills",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "canada",
+      "url": "https://www.grad.ubc.ca/prospective-students/application-admission/check-your-eligibility",
+      "status": 200,
+      "final": "https://www.grad.ubc.ca/prospective-students/application-admission/check-your-eligibility",
+      "title": "Check your eligibility | Graduate School at The University of British Columbia (UBC)"
+    },
+    {
+      "key": "us",
+      "url": "https://gradadmissions.stanford.edu/apply/eligibility",
+      "status": 200,
+      "final": "https://gradadmissions.stanford.edu/apply/eligibility",
+      "title": "Eligibility | Graduate Admissions"
+    },
+    {
+      "key": "uk",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "ireland",
+      "url": "https://www.tcd.ie/study/international/how-to-apply/entry-requirements/",
+      "error": "HTTP Error 300: Multiple Choices"
+    },
+    {
+      "key": "singapore",
+      "url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "key": "australia",
+      "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/entry-requirements/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "nz",
+      "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-science-msc.html",
+      "status": 200,
+      "final": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-science-msc.html",
+      "title": "Master of Science – University of Auckland"
+    },
+    {
+      "key": "germany",
+      "url": "https://www.uni-assist.de/en/how-to-apply/",
+      "status": 200,
+      "final": "https://www.uni-assist.de/en/how-to-apply/",
+      "title": "How to apply | uni-assist"
+    },
+    {
+      "key": "netherlands",
+      "url": "https://www.studyinnl.org/plan-your-stay/admission-requirements",
+      "status": 200,
+      "final": "https://www.studyinnl.org/plan-your-stay/admission-requirements",
+      "title": "Admission requirements | Study in NL"
+    },
+    {
+      "key": "ircc",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+      "error": "The read operation timed out"
+    },
+    {
+      "key": "ukvisa",
+      "url": "https://www.gov.uk/graduate-visa",
+      "status": 200,
+      "final": "https://www.gov.uk/graduate-visa",
+      "title": "Graduate visa: Overview - GOV.UK"
+    },
+    {
+      "key": "funding",
+      "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "labor",
+      "url": "https://www.bls.gov/ooh/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "archives",
+      "url": "https://www.rfc-editor.org/rfc/rfc5545",
+      "status": 200,
+      "final": "https://www.rfc-editor.org/info/rfc5545/",
+      "title": "RFC 5545: Internet Calendaring and Scheduling Core Object Specification (iCalendar) | RFC Editor"
+    },
+    {
+      "key": "spec_source",
+      "url": "https://raw.githubusercontent.com/agentskills/agentskills/main/docs/specification.mdx",
+      "status": 200,
+      "final": "https://raw.githubusercontent.com/agentskills/agentskills/main/docs/specification.mdx"
+    },
+    {
+      "key": "spec_docs",
+      "url": "https://agentskills.io/specification.md",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "anthropic_source",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/main/README.md",
+      "status": 200,
+      "final": "https://raw.githubusercontent.com/anthropics/skills/main/README.md"
+    },
+    {
+      "key": "claude_docs",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/skills",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)>"
+    },
+    {
+      "key": "uk",
+      "url": "https://www.ed.ac.uk/studying/postgraduate/applying/entry-requirements",
+      "status": 200,
+      "final": "https://study.ed.ac.uk/postgraduate/applying/entry-requirements"
+    },
+    {
+      "key": "ireland",
+      "url": "https://www.ucd.ie/graduateadmissions/admissions/entryrequirements/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "singapore",
+      "url": "https://www.nus.edu.sg/oam/admissions/graduate-programmes",
+      "status": 200,
+      "final": "https://www.nus.edu.sg/oam/admissions/graduate-programmes"
+    },
+    {
+      "key": "singapore_ntu",
+      "url": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide",
+      "status": 200,
+      "final": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
+    },
+    {
+      "key": "australia",
+      "url": "https://www.studyassist.gov.au/financial-and-study-support/international-students",
+      "error": "The read operation timed out"
+    },
+    {
+      "key": "australia_anu",
+      "url": "https://programsandcourses.anu.edu.au/program/mcomp",
+      "status": 200,
+      "final": "https://programsandcourses.anu.edu.au/Error/Index/404?aspxerrorpath=/program/mcomp"
+    },
+    {
+      "key": "ircc",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation.html",
+      "error": "The read operation timed out"
+    },
+    {
+      "key": "funding",
+      "url": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
+      "status": 200,
+      "final": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng"
+    },
+    {
+      "key": "labor",
+      "url": "https://www.jobbank.gc.ca/trend-analysis",
+      "status": 200,
+      "final": "https://www.jobbank.gc.ca/trend-analysis"
+    }
+  ]
+}

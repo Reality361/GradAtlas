@@ -1,0 +1,33 @@
+Environment: Windows
+Python 3.12.1
+
+> python tools/validate.py
+PASS: skill metadata, 29 Markdown files, 5 record fixtures, and evaluation index
+
+> python -m unittest discover -s tests -v
+test_audit_keeps_distinct_states_and_rechecks (test_gradatlas.GradAtlasTests.test_audit_keeps_distinct_states_and_rechecks) ... ok
+test_bad_evidence_ids (test_gradatlas.GradAtlasTests.test_bad_evidence_ids) ... ok
+test_cli_installed_without_repository (test_gradatlas.GradAtlasTests.test_cli_installed_without_repository) ... ok
+test_cli_never_overwrites_calendar (test_gradatlas.GradAtlasTests.test_cli_never_overwrites_calendar) ... ok
+test_confirmed_cost_and_funding (test_gradatlas.GradAtlasTests.test_confirmed_cost_and_funding) ... ok
+test_conflict_and_confirmed_zero (test_gradatlas.GradAtlasTests.test_conflict_and_confirmed_zero) ... ok
+test_invalid_deadline_dependency_and_offset (test_gradatlas.GradAtlasTests.test_invalid_deadline_dependency_and_offset) ... ok
+test_missing_expense_keeps_net_unknown (test_gradatlas.GradAtlasTests.test_missing_expense_keeps_net_unknown) ... ok
+test_missing_rate (test_gradatlas.GradAtlasTests.test_missing_rate) ... ok
+test_pareto_ties_and_dominance (test_gradatlas.GradAtlasTests.test_pareto_ties_and_dominance) ... ok
+test_payment_does_not_prove_submission (test_gradatlas.GradAtlasTests.test_payment_does_not_prove_submission) ... ok
+test_schedule_export (test_gradatlas.GradAtlasTests.test_schedule_export) ... ok
+test_sensitivity_and_noncomparable_cases (test_gradatlas.GradAtlasTests.test_sensitivity_and_noncomparable_cases) ... ok
+test_unknown_date_conflicts_with_fixed_timing (test_gradatlas.GradAtlasTests.test_unknown_date_conflicts_with_fixed_timing) ... ok
+test_valid_fixtures (test_gradatlas.GradAtlasTests.test_valid_fixtures) ... ok
+test_wrong_evidence_scope (test_gradatlas.GradAtlasTests.test_wrong_evidence_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.309s
+
+OK
+
+> Independent local skill metadata validator
+Skill is valid!
+
+PASS: standalone archive matches all 23 distributed files
